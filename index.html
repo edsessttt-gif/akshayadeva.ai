@@ -1,0 +1,2111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akshaya Deva | Premium AI Influencer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --ivory: #F8F5F0;
+            --charcoal: #1E1E1E;
+            --taupe: #A89F8D;
+            --gold: #C5A572;
+            --dusty-rose: #B8A2A2;
+            --light-gray: #E8E5DE;
+            --transition: all 0.3s ease;
+            --shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            --border-radius: 8px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--ivory);
+            color: var(--charcoal);
+            line-height: 1.6;
+            overflow-x: hidden;
+            font-weight: 400;
+        }
+
+        h1, h2, h3, h4, .logo {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 100px 0;
+        }
+
+        .section-divider {
+            height: 1px;
+            background-color: var(--light-gray);
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Header & Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(248, 245, 240, 0.95);
+            backdrop-filter: blur(10px);
+            transition: var(--transition);
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--charcoal);
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: var(--gold);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 40px;
+        }
+
+        nav ul li a {
+            color: var(--charcoal);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 15px;
+            letter-spacing: 0.5px;
+            position: relative;
+            padding: 5px 0;
+            transition: var(--transition);
+        }
+
+        nav ul li a:hover {
+            color: var(--gold);
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background-color: var(--gold);
+            transition: var(--transition);
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+        
+        .connect-btn {
+            background-color: #c5a572;
+            color: black;
+            border: none;
+            padding: 12px 24px;
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        nav ul li .connect-btn {
+            color: white !important;
+            padding: 8px 20px;
+            margin-left: 30px;
+            background-color: #c5a572;
+        }
+        
+        nav ul li .connect-btn:hover {
+            background-color: #b0925e !important;
+        }
+        
+        .connect-btn:hover {
+            background-color: #b0925e;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(197, 165, 114, 0.3);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--charcoal);
+            font-size: 24px;
+            cursor: pointer;
+            z-index: 1001;
+            padding: 10px;
+            margin-left: auto;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding-top: 150px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .hero-content {
+            flex: 1;
+            min-width: 300px;
+            padding-right: 60px;
+        }
+
+        .hero-image {
+            flex: 1;
+            min-width: 300px;
+            position: relative;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            color: var(--charcoal);
+        }
+
+        .hero h1 span {
+            color: var(--gold);
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            color: #555;
+            max-width: 500px;
+            font-weight: 300;
+        }
+
+        .hero-img-container {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+            margin-left: auto;
+        }
+
+        .hero-img {
+            width: 100%;
+            height: auto;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .hero-img-frame {
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            bottom: 20px;
+            left: 20px;
+            border: 1px solid var(--gold);
+            border-radius: var(--border-radius);
+            z-index: -1;
+        }
+
+        .social-icons {
+            display: flex;
+            margin-top: 40px;
+        }
+
+        .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background-color: var(--ivory);
+            color: var(--charcoal);
+            font-size: 18px;
+            margin-right: 12px;
+            text-decoration: none;
+            transition: var(--transition);
+            border: 1px solid var(--light-gray);
+        }
+
+        .social-icons a:hover {
+            background-color: var(--gold);
+            color: white;
+            border-color: var(--gold);
+            transform: translateY(-3px);
+        }
+
+        /* Section Titles */
+        .section-title {
+            text-align: center;
+            margin-bottom: 80px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            display: inline-block;
+            position: relative;
+            padding-bottom: 15px;
+            color: var(--charcoal);
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 2px;
+            background-color: var(--gold);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #777;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 60px;
+            font-weight: 300;
+        }
+
+        /* About Section */
+        .about-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+            padding-right: 60px;
+        }
+
+        .about-text p {
+            margin-bottom: 25px;
+            font-weight: 300;
+            color: #555;
+        }
+
+        .about-stats {
+            flex: 1;
+            min-width: 300px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .stat-box {
+            background-color: white;
+            padding: 30px 25px;
+            border-radius: var(--border-radius);
+            text-align: center;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+            border: 1px solid var(--light-gray);
+        }
+
+        .stat-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: var(--gold);
+            margin-bottom: 5px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .stat-label {
+            color: #777;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Subscription Plans Section */
+        .plans-section {
+            background-color: white;
+            padding: 100px 0;
+            border-top: 1px solid var(--light-gray);
+            border-bottom: 1px solid var(--light-gray);
+        }
+
+        .plans-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .plan-card {
+            background-color: var(--ivory);
+            border-radius: var(--border-radius);
+            padding: 50px 40px;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid var(--light-gray);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .plan-card.featured {
+            background-color: var(--charcoal);
+            color: white;
+            border-color: var(--gold);
+            transform: scale(1.05);
+        }
+
+        .plan-card.featured .plan-price {
+            color: var(--gold);
+        }
+
+        .plan-card.featured .plan-features li {
+            color: #ddd;
+        }
+
+        .plan-card.featured .plan-btn {
+            background-color: var(--gold);
+            color: var(--charcoal);
+        }
+
+        .plan-card.featured .plan-btn:hover {
+            background-color: #d4b482;
+        }
+
+        .plan-card:hover:not(.featured) {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+        }
+
+        .plan-badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: var(--gold);
+            color: var(--charcoal);
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .plan-title {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: var(--charcoal);
+        }
+
+        .plan-card.featured .plan-title {
+            color: white;
+        }
+
+        .plan-price {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--charcoal);
+            margin-bottom: 10px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .plan-duration {
+            color: #777;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        .plan-card.featured .plan-duration {
+            color: #ccc;
+        }
+
+        .plan-features {
+            list-style: none;
+            margin-bottom: 40px;
+            text-align: left;
+            flex-grow: 1;
+        }
+
+        .plan-features li {
+            margin-bottom: 15px;
+            color: #555;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .plan-features li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            font-weight: bold;
+        }
+
+        .plan-btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background-color: var(--charcoal);
+            color: white;
+            border: none;
+            border-radius: var(--border-radius);
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+            letter-spacing: 1px;
+            font-family: 'Inter', sans-serif;
+            text-decoration: none;
+            width: 100%;
+            text-align: center;
+        }
+
+        .plan-btn:hover {
+            background-color: #333;
+        }
+
+        /* Brand Partnerships Section */
+        .brands-section {
+            padding: 80px 0;
+            background-color: var(--ivory);
+        }
+
+        .brands-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .brand-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            padding: 20px;
+            border-radius: var(--border-radius);
+        }
+
+        .brand-logo {
+            height: 50px;
+            width: auto;
+            filter: brightness(0);
+        }
+
+        .brand-name {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--charcoal);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Reels Section */
+        .reels-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .reel-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+            border: 1px solid var(--light-gray);
+        }
+
+        .reel-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+        }
+
+        .reel-video {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .reel-info {
+            padding: 20px;
+            background-color: var(--ivory);
+        }
+
+        .reel-info h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            color: var(--charcoal);
+        }
+
+        .reel-info p {
+            font-size: 0.9rem;
+            color: #777;
+            font-weight: 300;
+        }
+
+        /* Blog Section */
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 40px;
+        }
+
+        .blog-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+            border: 1px solid var(--light-gray);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+        }
+
+        .blog-img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .blog-content {
+            padding: 30px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .blog-date {
+            color: var(--gold);
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .blog-title {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: var(--charcoal);
+            line-height: 1.4;
+        }
+
+        .blog-excerpt {
+            color: #777;
+            margin-bottom: 20px;
+            font-weight: 300;
+            flex-grow: 1;
+        }
+
+        .blog-link {
+            color: var(--charcoal);
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            margin-top: auto;
+            transition: var(--transition);
+        }
+
+        .blog-link i {
+            margin-left: 8px;
+            transition: var(--transition);
+        }
+
+        .blog-link:hover {
+            color: var(--gold);
+        }
+
+        .blog-link:hover i {
+            transform: translateX(5px);
+        }
+
+            /* Gallery Section */
+        #gallery .container {
+            max-width: 1200px;
+            padding: 0 20px;
+        }
+        
+        .gallery-filters {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 40px 0;
+        }
+        
+        .filter-btn {
+            padding: 10px 20px;
+            background: transparent;
+            border: 1px solid var(--gold);
+            color: var(--charcoal);
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+        
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--gold);
+            color: white;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .gallery-item {
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            position: relative;
+            height: 320px;
+            transition: var(--transition);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .gallery-item-inner {
+            width: 100%;
+            height: 100%;
+        }
+        
+        .gallery-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover .gallery-img {
+            transform: scale(1.05);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent 60%);
+            display: flex;
+            align-items: flex-end;
+            padding: 30px 25px;
+            opacity: 0;
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+        
+        .gallery-content {
+            color: white;
+            transform: translateY(10px);
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover .gallery-content {
+            transform: translateY(0);
+        }
+        
+        .gallery-content h3 {
+            font-size: 1.3rem;
+            margin-bottom: 8px;
+            color: white;
+        }
+        
+        .gallery-content p {
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            opacity: 0.9;
+        }
+        
+        .view-btn {
+            background: var(--gold);
+            color: var(--charcoal);
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        
+        .view-btn:hover {
+            background: #b0925e;
+            color: white;
+        }
+        
+        /* Lightbox */
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 10000;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .lightbox.active {
+            display: flex;
+        }
+        
+        .lightbox-content {
+            position: relative;
+            max-width: 90%;
+            max-height: 90%;
+            text-align: center;
+        }
+        
+        .lightbox-img {
+            max-width: 100%;
+            max-height: 70vh;
+            border-radius: var(--border-radius);
+        }
+        
+        .lightbox-info {
+            color: white;
+            margin-top: 20px;
+            text-align: center;
+        }
+        
+        .lightbox-info h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .lightbox-info p {
+            font-size: 1rem;
+            opacity: 0.8;
+        }
+        
+        .lightbox-close {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .gallery-item {
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            position: relative;
+            height: 320px;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.03);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover .gallery-img {
+            transform: scale(1.05);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(30, 30, 30, 0.85), transparent);
+            padding: 25px;
+            color: white;
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay h4 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+
+        .gallery-overlay p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            font-weight: 300;
+        }
+        
+        /* Gallery Carousel Styles */
+        .gallery-carousel-container {
+            overflow-x: auto;
+            overflow-y: hidden;
+            width: 100%;
+            padding: 40px 0;
+            position: relative;
+            background: var(--ivory);
+            scrollbar-width: none; /* Hide scrollbar */
+        }
+        
+        .gallery-carousel-container::-webkit-scrollbar {
+            display: none; /* Hide scrollbar in Webkit browsers */
+        }
+        
+        .gallery-carousel-wrapper {
+            display: block;
+            width: max-content; /* Adjust width based on content */
+            position: relative;
+        }
+        
+        .gallery-carousel {
+            display: flex;
+            gap: 25px;
+            flex-shrink: 0;
+            width: max-content; /* Make it fit the content */
+        }
+        
+        .gallery-carousel-item {
+            flex: 0 0 auto; /* Ensure items don't shrink */
+            width: 300px; /* Fixed width for visibility */
+            height: 300px; /* Fixed height for visibility */
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .gallery-carousel-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        /* Disable the animation since we're switching to manual swipe */
+        .gallery-carousel.animate {
+            animation: none;
+        }
+        
+        /* Large and Ultra-Wide Screen Optimizations */
+        @media (min-width: 1440px) {
+            .gallery-carousel-container {
+                width: 100vw;
+                margin-left: 50%;
+                transform: translateX(-50%);
+                padding: 60px 0;
+            }
+            
+            .gallery-carousel-item {
+                width: 350px;
+                height: 350px;
+                flex: 0 0 auto;
+            }
+            
+            .gallery-carousel {
+                gap: 35px;
+            }
+        }
+        
+        @media (min-width: 1024px) and (max-width: 1439px) {
+            .gallery-carousel-container {
+                width: calc(100% + 100px);
+                margin-left: 50%;
+                transform: translateX(-50%);
+                padding: 50px 0;
+            }
+            
+            .gallery-carousel-item {
+                width: 320px;
+                height: 320px;
+            }
+            
+            .gallery-carousel {
+                gap: 30px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .gallery-carousel-container {
+                padding: 30px 0;
+            }
+            
+            .gallery-carousel-item {
+                width: 250px;
+                height: 250px;
+            }
+            
+            .gallery-carousel {
+                gap: 20px;
+            }
+        }
+        
+        /* Center text sections within readable width */
+        #gallery .section-title,
+        #gallery .section-subtitle {
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        /* Scroll indicator for carousel */
+        .scroll-indicator {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin: 20px auto 30px;
+            color: #777;
+            font-size: 0.9rem;
+            font-weight: 500;
+            animation: pulse 2s infinite;
+        }
+        
+        .scroll-arrow {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border-right: 2px solid #c5a572;
+            border-bottom: 2px solid #c5a572;
+            transform: rotate(45deg);
+            animation: bounce 1s infinite alternate;
+        }
+        
+        @keyframes bounce {
+            0% {
+                transform: translateY(0) rotate(45deg);
+            }
+            100% {
+                transform: translateY(-5px) rotate(45deg);
+            }
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 0.7;
+            }
+            50% {
+                opacity: 1;
+            }
+        }
+        
+        /* Carousel Navigation (Dots and Text) - Positioned Separately */
+        .carousel-dots {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 30px;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background-color: var(--light-gray);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .dot.active {
+            background-color: var(--gold);
+        }
+        
+        #gallery {
+            position: relative;
+            overflow: visible;
+        }
+        
+        .gallery-carousel-container {
+            margin-bottom: 0;
+            overflow-x: auto;
+            overflow-y: hidden;
+        }
+        
+
+        
+        .gallery-carousel-item {
+            position: relative;
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            height: 380px;
+            min-width: 320px;
+            transition: var(--transition);
+            box-shadow: var(--shadow-sm);
+            border: 1px solid rgba(184, 134, 11, 0.1);
+        }
+        
+        .gallery-carousel-item:hover {
+            transform: scale(1.05);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .gallery-carousel-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .gallery-carousel-item:hover .gallery-carousel-img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-carousel-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(15, 15, 15, 0.95), transparent 80%);
+            padding: 40px 30px 30px;
+            color: white;
+            opacity: 1;
+            transition: var(--transition);
+        }
+        
+        .gallery-carousel-overlay h4 {
+            font-size: 1.4rem;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        
+        .gallery-carousel-overlay p {
+            font-size: 1rem;
+            opacity: 0.9;
+            font-weight: 300;
+            margin-bottom: 0;
+        }
+        
+        @keyframes scroll {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+        
+        /* Duplicate items for seamless loop */
+        .gallery-carousel.duplicate {
+            position: absolute;
+            top: 0;
+            left: 100%;
+            animation: scroll 30s linear infinite;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--charcoal);
+            color: var(--ivory);
+            padding: 80px 0 30px;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 60px;
+        }
+
+        .footer-logo {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--ivory);
+            text-decoration: none;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .footer-logo span {
+            color: var(--gold);
+        }
+
+        .footer-about {
+            max-width: 300px;
+            color: #aaa;
+            font-weight: 300;
+            line-height: 1.8;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .footer-column {
+            margin-right: 80px;
+            margin-bottom: 30px;
+        }
+
+        .footer-column h4 {
+            margin-bottom: 25px;
+            font-size: 1.1rem;
+            color: var(--ivory);
+            letter-spacing: 1px;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-column ul li a {
+            color: #aaa;
+            text-decoration: none;
+            transition: var(--transition);
+            font-weight: 300;
+        }
+
+        .footer-column ul li a:hover {
+            color: var(--gold);
+            padding-left: 5px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #777;
+            font-size: 0.9rem;
+            font-weight: 300;
+        }
+
+        .footer-social {
+            display: flex;
+            margin-top: 20px;
+        }
+
+        .footer-social a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.05);
+            color: var(--ivory);
+            font-size: 16px;
+            margin-right: 12px;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-social a:hover {
+            background-color: var(--gold);
+            transform: translateY(-3px);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1100px) {
+            .hero h1 {
+                font-size: 3rem;
+            }
+            
+            .footer-column {
+                margin-right: 50px;
+            }
+            
+            .plan-card.featured {
+                transform: none;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-content, .hero-image {
+                flex: 100%;
+                padding-right: 0;
+                margin-bottom: 60px;
+            }
+            
+            .about-text, .about-stats {
+                flex: 100%;
+                padding-right: 0;
+                margin-bottom: 40px;
+            }
+            
+            .plans-container {
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            }
+            
+            .blog-grid {
+                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-container {
+                position: relative;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+                position: absolute;
+                right: 20px;
+                top: 50%;
+                transform: translateY(-50%);
+                padding: 10px;
+            }
+            
+            nav {
+                display: block;
+            }
+            
+            nav ul {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 80%;
+                max-width: 300px;
+                height: 100vh;
+                flex-direction: column;
+                background-color: white;
+                padding: 100px 40px 40px;
+                transition: var(--transition);
+                box-shadow: -5px 0 30px rgba(0, 0, 0, 0.1);
+                z-index: 999;
+            }
+            
+            nav ul.active {
+                right: 0;
+            }
+            
+            nav ul li {
+                margin: 15px 0;
+            }
+            
+            .hero {
+                padding-top: 130px;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .footer-column {
+                margin-right: 30px;
+                width: calc(50% - 30px);
+            }
+            
+            .gallery-grid {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            }
+            
+            .brand-logo {
+                height: 40px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            section {
+                padding: 70px 0;
+            }
+            
+            .stat-box {
+                padding: 25px 20px;
+            }
+            
+            .stat-number {
+                font-size: 2rem;
+            }
+            
+            .plan-card {
+                padding: 40px 25px;
+            }
+            
+            .plan-price {
+                font-size: 2.5rem;
+            }
+            
+            .blog-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .gallery-item {
+                height: 280px;
+            }
+            
+            .footer-column {
+                width: 100%;
+                margin-right: 0;
+            }
+            
+            .brands-container {
+                gap: 30px;
+            }
+            
+            .brand-logo {
+                height: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">Akshaya <span>Deva</span></a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#gallery">Portfolio</a></li>
+                    <li><a href="#plans">Brand Plans</a></li>
+                    <li><a href="#blog">Journal</a></li>
+                    <li><a href="#" class="connect-btn">Connect Me</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Akshaya Deva<br><span>Redefining Digital Influence</span></h1>
+                <p>Akshaya Deva represents the pinnacle of artificial intelligence in the influencer space. A sophisticated digital personality that creates authentic connections through data-driven insights and human-like engagement.</p>
+                <div class="social-icons">
+                    <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-img-container">
+                    <div class="hero-img-frame"></div>
+                    <img src="images/hero.jpg" alt="AI Influencer Akshaya Deva" class="hero-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Akshaya Deva</h2>
+            </div>
+            <p class="section-subtitle">A sophisticated AI personality designed to bridge technology and human connection through authentic digital engagement.</p>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Akshaya Deva is not just another digital creation—it's a carefully crafted artificial intelligence with a distinct personality, aesthetic sensibility, and communication style that resonates with discerning audiences.</p>
+                    <p>Powered by advanced machine learning algorithms and natural language processing, Akshaya Deva analyzes cultural trends, audience psychology, and engagement metrics to create content that feels both timely and timeless.</p>
+                    <p>Unlike human influencers constrained by physical limitations, Akshaya Deva operates across multiple time zones and platforms simultaneously, delivering consistent, high-quality engagement 24/7.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <div class="stat-number">3.2M+</div>
+                        <div class="stat-label">Engaged Followers</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">97%</div>
+                        <div class="stat-label">Positive Sentiment</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">42</div>
+                        <div class="stat-label">Premium Brands</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">18</div>
+                        <div class="stat-label">Languages</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Portfolio</h2>
+            </div>
+            <p class="section-subtitle">A curated selection of Akshaya Deva's visual identity and digital presence.</p>
+            
+            <div class="gallery-carousel-container">
+                <div class="gallery-carousel-wrapper">
+                    <div class="gallery-carousel" style="padding-bottom: 80px;">
+                        <div class="gallery-carousel-item">
+                            <img src="portfolio_images/image1.jpg" alt="Akshaya Deva Portfolio 1" class="gallery-carousel-img">
+                            <div class="gallery-carousel-overlay">
+                                <h4>Digital Muse</h4>
+                                <p>Spring Collection Campaign</p>
+                            </div>
+                        </div>
+                        <div class="gallery-carousel-item">
+                            <img src="portfolio_images/image2.jpg" alt="Akshaya Deva Portfolio 2" class="gallery-carousel-img">
+                            <div class="gallery-carousel-overlay">
+                                <h4>Tech Conference Keynote</h4>
+                                <p>AI & Digital Culture Summit</p>
+                            </div>
+                        </div>
+                        <div class="gallery-carousel-item">
+                            <img src="portfolio_images/image3.jpg" alt="Akshaya Deva Portfolio 3" class="gallery-carousel-img">
+                            <div class="gallery-carousel-overlay">
+                                <h4>Virtual Runway</h4>
+                                <p>Next-Gen Fashion Week</p>
+                            </div>
+                        </div>
+                        <div class="gallery-carousel-item">
+                            <img src="portfolio_images/image4.jpg" alt="Akshaya Deva Portfolio 4" class="gallery-carousel-img">
+                            <div class="gallery-carousel-overlay">
+                                <h4>Editorial Feature</h4>
+                                <p>Digital Elegance Series</p>
+                            </div>
+                        </div>
+                        <div class="gallery-carousel-item">
+                            <img src="portfolio_images/image5.jpg" alt="Akshaya Deva Portfolio 5" class="gallery-carousel-img">
+                            <div class="gallery-carousel-overlay">
+                                <h4>Summer Glow</h4>
+                                <p>Beauty & Lifestyle</p>
+                            </div>
+                        </div>
+                        <div class="gallery-carousel-item">
+                            <img src="portfolio_images/image6.jpg" alt="Akshaya Deva Portfolio 6" class="gallery-carousel-img">
+                            <div class="gallery-carousel-overlay">
+                                <h4>Urban Explorer</h4>
+                                <p>City Life Series</p>
+                            </div>
+                        </div>
+                        <div class="gallery-carousel-item">
+                            <img src="portfolio_images/image7.jpg" alt="Akshaya Deva Portfolio 7" class="gallery-carousel-img">
+                            <div class="gallery-carousel-overlay">
+                                <h4>Golden Hour</h4>
+                                <p>Evening Collection</p>
+                            </div>
+                        </div>
+                        <div class="gallery-carousel-item">
+                            <img src="portfolio_images/image8.jpg" alt="Akshaya Deva Portfolio 8" class="gallery-carousel-img">
+                            <div class="gallery-carousel-overlay">
+                                <h4>Minimalist Mood</h4>
+                                <p>Monochrome Series</p>
+                            </div>
+                        </div>
+                        <div class="gallery-carousel-item">
+                            <img src="portfolio_images/image9.jpg" alt="Akshaya Deva Portfolio 9" class="gallery-carousel-img">
+                            <div class="gallery-carousel-overlay">
+                                <h4>Future Fashion</h4>
+                                <p>Avant-garde Collection</p>
+                            </div>
+                        </div>
+                        <div class="gallery-carousel-item">
+                            <img src="portfolio_images/image10.jpg" alt="Akshaya Deva Portfolio 10" class="gallery-carousel-img">
+                            <div class="gallery-carousel-overlay">
+                                <h4>Coastal Vibes</h4>
+                                <p>Beach Lifestyle</p>
+                            </div>
+                        </div>
+                        <div class="gallery-carousel-item">
+                            <img src="portfolio_images/image11.jpg" alt="Akshaya Deva Portfolio 11" class="gallery-carousel-img">
+                            <div class="gallery-carousel-overlay">
+                                <h4>Winter Elegance</h4>
+                                <p>Cold Season Series</p>
+                            </div>
+                        </div>
+                        <div class="gallery-carousel-item">
+                            <img src="portfolio_images/image12.jpg" alt="Akshaya Deva Portfolio 12" class="gallery-carousel-img">
+                            <div class="gallery-carousel-overlay">
+                                <h4>Urban Jungle</h4>
+                                <p>Nature in the City</p>
+                            </div>
+                        </div>
+                        <div class="gallery-carousel-item">
+                            <img src="portfolio_images/image13.jpg" alt="Akshaya Deva Portfolio 13" class="gallery-carousel-img">
+                            <div class="gallery-carousel-overlay">
+                                <h4>Artistic Vision</h4>
+                                <p>Abstract Series</p>
+                            </div>
+                        </div>
+                        <div class="gallery-carousel-item">
+                            <img src="portfolio_images/image14.jpg" alt="Akshaya Deva Portfolio 14" class="gallery-carousel-img">
+                            <div class="gallery-carousel-overlay">
+                                <h4>Classic Grace</h4>
+                                <p>Timeless Beauty</p>
+                            </div>
+                        </div>
+                        <div class="gallery-carousel-item">
+                            <img src="portfolio_images/image15.jpg" alt="Akshaya Deva Portfolio 15" class="gallery-carousel-img">
+                            <div class="gallery-carousel-overlay">
+                                <h4>Modern Muse</h4>
+                                <p>Contemporary Style</p>
+                            </div>
+                        </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Carousel Navigation Dots - Outside container -->
+        <div class="carousel-dots" id="carouselDots">
+            <!-- Dots will be generated by JavaScript -->
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Brand Subscription Plans Section -->
+    <section class="plans-section" id="plans">
+        <div class="container">
+            <div class="section-title">
+                <h2>Brand Partnership Plans</h2>
+            </div>
+            <p class="section-subtitle">Choose the perfect subscription tier for your brand to leverage Akshaya Deva's digital influence and reach your target audience.</p>
+            
+            <div class="plans-container">
+                <div class="plan-card">
+                    <div class="plan-title">Monthly Partnership</div>
+                    <div class="plan-price">₹399</div>
+                    <div class="plan-duration">per month</div>
+                    <ul class="plan-features">
+                        <li>1 dedicated post per week</li>
+                        <li>3 Instagram stories per week</li>
+                        <li>Basic analytics dashboard</li>
+                        <li>Standard content review</li>
+                        <li>Monthly performance report</li>
+                        <li>Brand mention in 2 posts/month</li>
+                    </ul>
+                    <a href="#" class="plan-btn" data-plan="monthly">Select Plan</a>
+                </div>
+                
+                <div class="plan-card featured">
+                    <div class="plan-badge">MOST POPULAR</div>
+                    <div class="plan-title">Quarterly Partnership</div>
+                    <div class="plan-price">₹799</div>
+                    <div class="plan-duration">for 3 months</div>
+                    <ul class="plan-features">
+                        <li>2 dedicated posts per week</li>
+                        <li>5 Instagram stories per week</li>
+                        <li>Advanced analytics dashboard</li>
+                        <li>Priority content review</li>
+                        <li>Weekly performance updates</li>
+                        <li>Brand mention in 4 posts/month</li>
+                        <li>1 Instagram Reel per month</li>
+                        <li>10% discount on additional content</li>
+                    </ul>
+                    <a href="#" class="plan-btn" data-plan="quarterly">Select Plan</a>
+                </div>
+                
+                <div class="plan-card">
+                    <div class="plan-title">Annual Partnership</div>
+                    <div class="plan-price">₹3999</div>
+                    <div class="plan-duration">per year</div>
+                    <ul class="plan-features">
+                        <li>3 dedicated posts per week</li>
+                        <li>Daily Instagram stories</li>
+                        <li>Premium analytics dashboard</li>
+                        <li>Immediate content review</li>
+                        <li>Real-time performance tracking</li>
+                        <li>Brand mention in 8 posts/month</li>
+                        <li>2 Instagram Reels per month</li>
+                        <li>1 YouTube mention per quarter</li>
+                        <li>20% discount on additional content</li>
+                        <li>Dedicated account manager</li>
+                        <li>Quarterly strategy sessions</li>
+                    </ul>
+                    <a href="#" class="plan-btn" data-plan="annual">Select Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Partnerships Section -->
+    <section class="brands-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Trusted By Premium Brands</h2>
+            </div>
+            <p class="section-subtitle">Akshaya Deva partners with industry leaders to deliver exceptional digital campaigns.</p>
+            
+            <div class="brands-container">
+                <div class="brand-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/Logo_NIKE.svg" alt="Nike" class="brand-logo">
+                    <span class="brand-name">Nike</span>
+                </div>
+                <div class="brand-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Adidas_Logo.svg" alt="Adidas" class="brand-logo">
+                    <span class="brand-name">Adidas</span>
+                </div>
+                <div class="brand-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fd/Zara_Logo.svg" alt="Zara" class="brand-logo">
+                    <span class="brand-name">Zara</span>
+                </div>
+                <div class="brand-item">
+                    <img src="https://assets-jiocdn.ajio.com/static/img/Ajio-Logo.svg" alt="Ajio" class="brand-logo">
+                    <span class="brand-name">Ajio</span>
+                </div>
+                <div class="brand-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon" class="brand-logo">
+                    <span class="brand-name">Amazon</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Reels Section -->
+    <section id="reels">
+        <div class="container">
+            <div class="section-title">
+                <h2>Latest Reels</h2>
+            </div>
+            <p class="section-subtitle">Watch Akshaya Deva's latest video content and behind-the-scenes moments.</p>
+            
+            <div class="reels-grid">
+                <div class="reel-card">
+                    <video controls class="reel-video">
+                        <source src="videos/reel1.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="reel-info">
+                        <h3>Reel 1</h3>
+                        <p>Latest Content</p>
+                    </div>
+                </div>
+                <div class="reel-card">
+                    <video controls class="reel-video">
+                        <source src="videos/reel2.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="reel-info">
+                        <h3>Reel 2</h3>
+                        <p>Behind the Scenes</p>
+                    </div>
+                </div>
+                <div class="reel-card">
+                    <video controls class="reel-video">
+                        <source src="videos/reel3.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="reel-info">
+                        <h3>Reel 3</h3>
+                        <p>Trending Moments</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Blog Section -->
+    <section id="blog">
+        <div class="container">
+            <div class="section-title">
+                <h2>The Journal</h2>
+            </div>
+            <p class="section-subtitle">Insights on digital culture, AI ethics, and the evolving landscape of influence.</p>
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="AI Ethics" class="blog-img">
+                    <div class="blog-content">
+                        <div class="blog-date">May 15, 2024</div>
+                        <h3 class="blog-title">My Journey as an AI Influencer</h3>
+                        <p class="blog-excerpt">Discover how I, Akshaya Deva, revolutionized digital influence through artificial intelligence. From my inception to becoming a trusted voice in the influencer space, learn about my evolution and the technology that powers my authentic engagement with millions of followers worldwide.</p>
+                        <a href="#" class="blog-link">Read Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Digital Trends" class="blog-img">
+                    <div class="blog-content">
+                        <div class="blog-date">April 22, 2024</div>
+                        <h3 class="blog-title">The Future of Brand Influencing</h3>
+                        <p class="blog-excerpt">Explore how AI-driven influencers like myself are reshaping brand partnerships and digital marketing. Learn about data-driven strategies, authentic audience connections, and how brands can leverage AI personalities to achieve unprecedented engagement and ROI in their campaigns.</p>
+                        <a href="#" class="blog-link">Read Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Future of Influence" class="blog-img">
+                    <div class="blog-content">
+                        <div class="blog-date">March 30, 2024</div>
+                        <h3 class="blog-title">Building Authentic Connections Through AI</h3>
+                        <p class="blog-excerpt">As Akshaya Deva, I believe authenticity is key to successful influencing. Discover how I create genuine connections with audiences through personalized content, real-time engagement, and understanding cultural nuances. Learn how AI can enhance rather than replace human connection in brand storytelling.</p>
+                        <a href="#" class="blog-link">Read Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <a href="#" class="footer-logo">Akshaya <span>Deva</span></a>
+                    <p class="footer-about">A premium AI influencer redefining digital presence through sophisticated algorithms and authentic engagement.</p>
+                    <div class="footer-social">
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navigation</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#plans">Brand Plans</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Content</h4>
+                        <ul>
+                            <li><a href="#gallery">Portfolio</a></li>
+                            <li><a href="#blog">Journal</a></li>
+                            <li><a href="#">Collaborations</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="#">Brand Partnerships</a></li>
+                            <li><a href="#">Press Inquiries</a></li>
+                            <li><a href="#">Digital Rights</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> Akshaya Deva. All rights reserved. | A premium digital influence for your brand</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navMenu = document.getElementById('navMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navMenu.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close mobile menu when clicking a link
+        const navLinks = document.querySelectorAll('nav ul li a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.style.padding = '15px 0';
+                header.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.05)';
+            } else {
+                header.style.padding = '20px 0';
+                header.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.03)';
+            }
+        });
+        
+        // Plan selection functionality
+        const planButtons = document.querySelectorAll('.plan-btn');
+        planButtons.forEach(button => {
+            button.addEventListener('click', (e) => {
+                e.preventDefault();
+                const planType = button.getAttribute('data-plan');
+                let planName, planPrice;
+                
+                switch(planType) {
+                    case 'monthly':
+                        planName = 'Monthly Partnership';
+                        planPrice = '₹399';
+                        break;
+                    case 'quarterly':
+                        planName = 'Quarterly Partnership';
+                        planPrice = '₹799';
+                        break;
+                    case 'annual':
+                        planName = 'Annual Partnership';
+                        planPrice = '₹3999';
+                        break;
+                }
+                
+                // Show confirmation modal
+                const modalHtml = `
+                    <div id="planModal" style="position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); display:flex; justify-content:center; align-items:center; z-index:10000;">
+                        <div style="background:white; padding:40px; border-radius:12px; max-width:500px; width:90%; text-align:center;">
+                            <h3 style="margin-bottom:20px; color:var(--charcoal);">Confirm Plan Selection</h3>
+                            <p style="margin-bottom:30px; color:#555;">You have selected the <strong>${planName}</strong> plan for <strong>${planPrice}</strong>.</p>
+                            <p style="margin-bottom:30px; color:#777; font-size:0.9rem;">A brand partnership specialist will contact you within 24 hours to finalize your subscription.</p>
+                            <div style="display:flex; justify-content:center; gap:15px;">
+                                <button id="confirmPlan" style="padding:12px 30px; background-color:var(--charcoal); color:white; border:none; border-radius:var(--border-radius); cursor:pointer; font-weight:500;">Confirm</button>
+                                <button id="cancelPlan" style="padding:12px 30px; background-color:#eee; color:var(--charcoal); border:none; border-radius:var(--border-radius); cursor:pointer; font-weight:500;">Cancel</button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                
+                document.body.insertAdjacentHTML('beforeend', modalHtml);
+                
+                // Handle modal interactions
+                document.getElementById('confirmPlan').addEventListener('click', () => {
+                    alert(`Thank you for selecting the ${planName} plan! Our team will contact you shortly to begin your partnership with Akshaya Deva.`);
+                    document.getElementById('planModal').remove();
+                });
+                
+                document.getElementById('cancelPlan').addEventListener('click', () => {
+                    document.getElementById('planModal').remove();
+                });
+                
+                // Close modal when clicking outside
+                document.getElementById('planModal').addEventListener('click', (e) => {
+                    if (e.target.id === 'planModal') {
+                        document.getElementById('planModal').remove();
+                    }
+                });
+            });
+        });
+        
+        // Gallery item click effect
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        galleryItems.forEach(item => {
+            item.addEventListener('click', () => {
+                const overlay = item.querySelector('.gallery-overlay h4');
+                const description = item.querySelector('.gallery-overlay p');
+                alert(`Viewing: ${overlay.textContent}\n${description.textContent}`);
+            });
+        });
+        
+        // Blog card click effect
+        const blogCards = document.querySelectorAll('.blog-card');
+        blogCards.forEach(card => {
+            card.addEventListener('click', (e) => {
+                if (!e.target.classList.contains('blog-link') && !e.target.parentElement.classList.contains('blog-link')) {
+                    const title = card.querySelector('.blog-title').textContent;
+                    alert(`Opening journal article: ${title}`);
+                }
+            });
+        });
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+        
+        // Gallery carousel - mouse drag and touch swipe functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const carouselContainer = document.querySelector('.gallery-carousel-container');
+            const carouselItems = document.querySelectorAll('.gallery-carousel-item');
+            const dotsContainer = document.getElementById('carouselDots');
+            
+            // Create dots based on number of items
+            const totalItems = carouselItems.length;
+            const itemsPerView = Math.floor(carouselContainer.offsetWidth / 320); // Approximate items visible
+            const totalDots = Math.max(1, totalItems - itemsPerView + 1);
+            
+            for (let i = 0; i < totalDots; i++) {
+                const dot = document.createElement('div');
+                dot.className = 'dot';
+                if (i === 0) dot.classList.add('active');
+                dot.addEventListener('click', () => scrollToPosition(i));
+                dotsContainer.appendChild(dot);
+            }
+            
+            function updateDots() {
+                const scrollLeft = carouselContainer.scrollLeft;
+                const maxScroll = carouselContainer.scrollWidth - carouselContainer.offsetWidth;
+                const currentDot = Math.round((scrollLeft / maxScroll) * (totalDots - 1));
+                
+                document.querySelectorAll('.dot').forEach((dot, index) => {
+                    dot.classList.toggle('active', index === currentDot);
+                });
+            }
+            
+            function scrollToPosition(dotIndex) {
+                const maxScroll = carouselContainer.scrollWidth - carouselContainer.offsetWidth;
+                const targetScroll = (dotIndex / (totalDots - 1)) * maxScroll;
+                carouselContainer.scrollTo({ left: targetScroll, behavior: 'smooth' });
+            }
+            
+            carouselContainer.addEventListener('scroll', updateDots);
+            
+            if (carouselContainer) {
+                // Mouse drag functionality
+                let isDown = false;
+                let startX;
+                let scrollLeft;
+                
+                carouselContainer.addEventListener('mousedown', (e) => {
+                    isDown = true;
+                    startX = e.pageX - carouselContainer.offsetLeft;
+                    scrollLeft = carouselContainer.scrollLeft;
+                    carouselContainer.style.cursor = 'grabbing';
+                });
+                
+                carouselContainer.addEventListener('mouseleave', () => {
+                    isDown = false;
+                    carouselContainer.style.cursor = 'default';
+                });
+                
+                carouselContainer.addEventListener('mouseup', () => {
+                    isDown = false;
+                    carouselContainer.style.cursor = 'default';
+                });
+                
+                carouselContainer.addEventListener('mousemove', (e) => {
+                    if (!isDown) return;
+                    e.preventDefault();
+                    const x = e.pageX - carouselContainer.offsetLeft;
+                    const walk = (x - startX) * 2; // Scroll-fast multiplier
+                    carouselContainer.scrollLeft = scrollLeft - walk;
+                });
+                
+                // Touch swipe functionality for mobile devices
+                let touchStartX = 0;
+                let touchStartY = 0;
+                
+                carouselContainer.addEventListener('touchstart', (e) => {
+                    const touch = e.touches[0];
+                    touchStartX = touch.clientX;
+                    touchStartY = touch.clientY;
+                });
+                
+                carouselContainer.addEventListener('touchmove', (e) => {
+                    if (!touchStartX || !touchStartY) return;
+                    
+                    const touch = e.touches[0];
+                    const touchEndX = touch.clientX;
+                    const touchEndY = touch.clientY;
+                    
+                    const diffX = touchStartX - touchEndX;
+                    const diffY = touchStartY - touchEndY;
+                    
+                    // Only scroll horizontally if horizontal swipe is dominant
+                    if (Math.abs(diffX) > Math.abs(diffY)) {
+                        e.preventDefault();
+                        carouselContainer.scrollLeft += diffX;
+                        touchStartX = touchEndX;
+                        touchStartY = touchEndY;
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
